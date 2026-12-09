@@ -25,76 +25,105 @@ window.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeLightbox();
 });
 
-function buildHeroActionBar(project) {
-  const buttons = [];
+function buildPlatformActionPanels(project) {
+  const panels = [];
   const isExternal = (url) => typeof url === "string" && /^https?:\/\//i.test(url);
 
-  if (project.installerUrl) {
-    const extAttrs = isExternal(project.installerUrl)
-      ? 'target="_blank" rel="noopener noreferrer"'
-      : "download";
-    buttons.push(`
-      <a href="${project.installerUrl}" ${extAttrs} class="px-5 py-2.5 rounded-xl bg-gradient-to-r ${project.accentColor || "from-emerald-600 to-teal-600"} hover:opacity-95 text-white font-extrabold text-xs sm:text-sm flex items-center gap-2 shadow-md transition transform hover:scale-[1.02]">
-        <i data-lucide="download" class="w-4 h-4"></i>
-        <span>推奨インストーラー (.zip)</span>
-      </a>
-    `);
-  }
-  if (project.rawExeUrl) {
-    const extAttrs = isExternal(project.rawExeUrl)
-      ? 'target="_blank" rel="noopener noreferrer"'
-      : "download";
-    buttons.push(`
-      <a href="${project.rawExeUrl}" ${extAttrs} class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
-        <span>単体 (.exe)</span>
-      </a>
-    `);
-  }
-  if (project.portableUrl) {
-    const extAttrs = isExternal(project.portableUrl)
-      ? 'target="_blank" rel="noopener noreferrer"'
-      : "download";
-    buttons.push(`
-      <a href="${project.portableUrl}" ${extAttrs} class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
-        <span>ポータブル (.zip)</span>
-      </a>
-    `);
-  }
-  if (project.androidApkUrl) {
-    buttons.push(`
-      <a href="${project.androidApkUrl}" download class="px-3.5 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold flex items-center gap-1.5 transition shadow-sm">
-        <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
-        <span>Android APK</span>
-      </a>
-    `);
-  }
   if (project.betaInfo) {
-    if (project.betaInfo.groupUrl && !project.installerUrl) {
-      buttons.push(`
-        <a href="${project.betaInfo.groupUrl}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+    const beta = project.betaInfo;
+    const androidBtns = [];
+    if (beta.groupUrl) {
+      androidBtns.push(`
+        <a href="${beta.groupUrl}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
           <span>① グループ参加</span>
           <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
         </a>
       `);
     }
-    if (project.betaInfo.testingUrl) {
-      buttons.push(`
-        <a href="${project.betaInfo.testingUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white text-xs font-extrabold flex items-center gap-1.5 shadow-md shadow-amber-500/20 transition">
+    if (beta.testingUrl) {
+      androidBtns.push(`
+        <a href="${beta.testingUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white text-xs font-extrabold flex items-center gap-1.5 shadow-md shadow-amber-500/20 transition">
           <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
-          <span>${project.installerUrl ? "Play β 承認" : "② テスト参加を承認"}</span>
+          <span>② Webでテスター承認</span>
         </a>
       `);
     }
-    if (project.betaInfo.playStoreUrl) {
-      buttons.push(`
-        <a href="${project.betaInfo.playStoreUrl}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
-          <i data-lucide="play" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
-          <span>Playストア</span>
+    if (beta.playStoreUrl) {
+      androidBtns.push(`
+        <a href="${beta.playStoreUrl}" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-xs font-bold flex items-center gap-1.5 shadow-sm transition">
+          <i data-lucide="play" class="w-3.5 h-3.5"></i>
+          <span>③ Playストア</span>
         </a>
       `);
     }
+    if (project.androidApkUrl) {
+      androidBtns.push(`
+        <a href="${project.androidApkUrl}" download class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-[11px] font-medium border border-slate-200 dark:border-slate-700 flex items-center gap-1.5 transition">
+          <i data-lucide="smartphone" class="w-3.5 h-3.5"></i>
+          <span>APK直接DL</span>
+        </a>
+      `);
+    }
+
+    panels.push(`
+      <div class="p-4 rounded-2xl bg-gradient-to-r from-amber-50/90 via-white to-emerald-50/70 dark:from-amber-950/35 dark:via-slate-900/90 dark:to-emerald-950/25 border border-amber-300/80 dark:border-amber-700/50">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+          <div class="flex items-center gap-2 text-xs sm:text-sm font-extrabold text-amber-800 dark:text-amber-300">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+            <span>📱 Android版 Google Play クローズドβテスト</span>
+          </div>
+          ${beta.packageId ? `<span class="text-[11px] font-mono text-slate-500 dark:text-slate-400">${beta.packageId}</span>` : ""}
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          ${androidBtns.join("")}
+        </div>
+      </div>
+    `);
   }
-  return buttons.join("");
+
+  if (project.installerUrl) {
+    const winBtns = [];
+    const extZip = isExternal(project.installerUrl) ? 'target="_blank" rel="noopener noreferrer"' : "download";
+    winBtns.push(`
+      <a href="${project.installerUrl}" ${extZip} class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-700 hover:to-indigo-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-sky-600/20 transition transform hover:scale-[1.02]">
+        <i data-lucide="download" class="w-4 h-4"></i>
+        <span>推奨インストーラー (.zip)</span>
+      </a>
+    `);
+    if (project.rawExeUrl) {
+      const extExe = isExternal(project.rawExeUrl) ? 'target="_blank" rel="noopener noreferrer"' : "download";
+      winBtns.push(`
+        <a href="${project.rawExeUrl}" ${extExe} class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <span>単体 (.exe)</span>
+        </a>
+      `);
+    }
+    if (project.portableUrl) {
+      const extPort = isExternal(project.portableUrl) ? 'target="_blank" rel="noopener noreferrer"' : "download";
+      winBtns.push(`
+        <a href="${project.portableUrl}" ${extPort} class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <span>ポータブル (.zip)</span>
+        </a>
+      `);
+    }
+
+    panels.push(`
+      <div class="p-4 rounded-2xl bg-gradient-to-r from-sky-50/80 via-white to-slate-50 dark:from-sky-950/30 dark:via-slate-900/90 dark:to-slate-900 border border-sky-200 dark:border-sky-800/50">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-3">
+          <div class="flex items-center gap-2 text-xs sm:text-sm font-extrabold text-sky-800 dark:text-sky-300">
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span>💻 Windows 10 / 11 デスクトップ版（無料配布）</span>
+          </div>
+          <span class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">無料インストーラー公開中</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          ${winBtns.join("")}
+        </div>
+      </div>
+    `);
+  }
+
+  return panels.join("");
 }
 
 function buildScreenshotsSection(project) {
@@ -209,10 +238,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const params = new URLSearchParams(window.location.search);
   const targetId = params.get("id") || "";
+  const platform = params.get("platform") || "";
   const project = projectsData.find((p) => p.id === targetId);
 
   if (window.PortfolioCommon) {
-    window.PortfolioCommon.populateAppMenus(projectsData, project ? project.id : "");
+    window.PortfolioCommon.populateAppMenus(projectsData, project ? project.id : "", platform);
   }
 
   if (!project) {
@@ -222,6 +252,15 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   document.title = `${project.title} | お勉強ロボ`;
+
+  const isWindowsContext = platform === "windows" || ((project.platforms || []).includes("windows") && !project.betaInfo);
+  const sectionCrumb = isWindowsContext
+    ? { href: "index.html#windows", label: "Windows アプリ" }
+    : project.betaInfo
+      ? { href: "index.html#beta", label: "Android βテスト" }
+      : { href: "index.html#in-dev", label: "開発中プロジェクト" };
+
+  const platformPanelsHtml = buildPlatformActionPanels(project);
 
   const metricsHtml = (project.metrics || [])
     .map((m) => `
@@ -255,7 +294,7 @@ document.addEventListener("DOMContentLoaded", () => {
     <nav class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-6 flex-wrap">
       <a href="index.html" class="hover:text-slate-900 dark:hover:text-slate-200 transition">トップ</a>
       <span>/</span>
-      <a href="index.html#projects" class="hover:text-slate-900 dark:hover:text-slate-200 transition">制作アプリ一覧</a>
+      <a href="${sectionCrumb.href}" class="hover:text-slate-900 dark:hover:text-slate-200 transition">${sectionCrumb.label}</a>
       <span>/</span>
       <span class="text-slate-800 dark:text-slate-200 font-semibold">${project.title}</span>
     </nav>
@@ -279,9 +318,9 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
       </div>
 
-      ${buildHeroActionBar(project) ? `
-        <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-2.5">
-          ${buildHeroActionBar(project)}
+      ${platformPanelsHtml ? `
+        <div class="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800 space-y-3">
+          ${platformPanelsHtml}
         </div>
       ` : ""}
     </section>
@@ -317,10 +356,14 @@ document.addEventListener("DOMContentLoaded", () => {
     <section class="pt-8 border-t border-slate-200 dark:border-slate-800">
       <div class="flex items-center justify-between gap-4 mb-5 flex-wrap">
         <h2 class="text-lg font-extrabold text-slate-900 dark:text-slate-100">他の制作アプリを見る</h2>
-        <a href="index.html#projects" class="text-xs sm:text-sm font-bold text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1">
-          <i data-lucide="arrow-left" class="w-4 h-4"></i>
-          <span>一覧ページに戻る</span>
-        </a>
+        <div class="flex items-center gap-4 text-xs sm:text-sm font-bold">
+          <a href="index.html#beta" class="text-amber-600 dark:text-amber-400 hover:underline flex items-center gap-1">
+            <span>Android βテスト一覧</span>
+          </a>
+          <a href="index.html#windows" class="text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1">
+            <span>Windows アプリ一覧</span>
+          </a>
+        </div>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
         ${othersHtml}

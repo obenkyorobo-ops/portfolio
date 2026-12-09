@@ -64,8 +64,13 @@
 
       <!-- Desktop Nav -->
       <nav class="hidden lg:flex items-center gap-2 xl:gap-4 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#projects" class="py-1.5 px-3 rounded-lg hover:text-sky-600 dark:hover:text-sky-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors whitespace-nowrap font-semibold">
-          制作アプリ一覧
+        <a href="#beta" class="py-1.5 px-3 rounded-lg bg-amber-50/90 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-300/80 dark:border-amber-700/60 hover:bg-amber-100 dark:hover:bg-amber-900/50 transition-colors flex items-center gap-1.5 whitespace-nowrap font-bold shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+          <span>Android βテスト</span>
+        </a>
+
+        <a href="#windows" class="py-1.5 px-3 rounded-lg hover:text-sky-600 dark:hover:text-sky-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors whitespace-nowrap font-semibold">
+          Windows アプリ
         </a>
 
         <div class="relative group" id="featuredAppsDropdown">
@@ -75,16 +80,11 @@
           </button>
 
           <div class="absolute left-0 top-full pt-2 w-72 opacity-0 translate-y-1 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-200 z-50">
-            <div class="p-2 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-200/90 dark:border-slate-800 shadow-xl shadow-slate-900/10 space-y-1">
+            <div class="p-2 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border border-slate-200/90 dark:border-slate-800 shadow-xl shadow-slate-900/10 space-y-1 max-h-[70vh] overflow-y-auto">
               <div id="navAppLinks" class="space-y-1"></div>
             </div>
           </div>
         </div>
-
-        <a href="#beta" class="py-1.5 px-3 rounded-lg hover:text-amber-600 dark:hover:text-amber-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 whitespace-nowrap">
-          <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
-          <span>Android Closed β</span>
-        </a>
 
         <a href="#techstack" class="py-1.5 px-3 rounded-lg hover:text-sky-600 dark:hover:text-sky-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition-colors whitespace-nowrap">Tech Stack</a>
       </nav>
@@ -128,8 +128,8 @@
   <div id="mobileMenuDrawer" class="hidden lg:hidden fixed inset-x-0 top-16 bg-white/95 dark:bg-slate-900/95 backdrop-blur-xl border-b border-slate-200 dark:border-slate-800 shadow-2xl z-30 max-h-[calc(100vh-4rem)] overflow-y-auto">
     <div class="max-w-7xl mx-auto px-4 py-5 space-y-4">
       <div class="flex flex-wrap gap-2 text-xs font-semibold">
-        <a href="#projects" class="mobile-nav-link px-3 py-2 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-800">制作アプリ一覧</a>
-        <a href="#beta" class="mobile-nav-link px-3 py-2 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800">Android βテスト</a>
+        <a href="#beta" class="mobile-nav-link px-3 py-2 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-700 dark:text-amber-300 border border-amber-200 dark:border-amber-800 font-bold">Android βテスト</a>
+        <a href="#windows" class="mobile-nav-link px-3 py-2 rounded-lg bg-sky-50 dark:bg-sky-950/40 text-sky-700 dark:text-sky-300 border border-sky-200 dark:border-sky-800">Windows アプリ</a>
         <a href="#techstack" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">Tech Stack</a>
         <a href="terms.html" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">利用規約</a>
         <a href="privacy.html" class="mobile-nav-link px-3 py-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">プライバシーポリシー</a>
@@ -137,7 +137,7 @@
       <div class="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider px-1">
         アプリ別詳細ページへ
       </div>
-      <div id="mobileAppLinks" class="grid grid-cols-1 sm:grid-cols-2 gap-2"></div>
+      <div id="mobileAppLinks" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
     </div>
   </div>
 
@@ -148,130 +148,134 @@
         <img src="assets/images/brand_logo.jpg" alt="お勉強ロボ" class="w-8 h-8 rounded-full object-cover ring-2 ring-amber-400" />
         <span class="text-amber-700 dark:text-amber-400 font-bold">お勉強ロボ (Obenkyou Robo)</span>
         <span class="text-slate-300 dark:text-slate-600">|</span>
-        <span class="text-slate-600 dark:text-slate-300 font-normal">Windows ＆ Android アプリ公式配布</span>
+        <span class="text-slate-600 dark:text-slate-300 font-normal">Android βテスト ＆ Windows 無料配布</span>
       </div>
 
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100 leading-tight mb-4" style="text-wrap: balance;">
-        <span class="bg-gradient-to-r from-amber-500 via-sky-500 to-indigo-500 bg-clip-text text-transparent">お勉強ロボ 公式アプリ一覧</span>
+        <span class="bg-gradient-to-r from-amber-500 via-sky-500 to-indigo-500 bg-clip-text text-transparent">お勉強ロボ 公式アプリ配布ハブ</span>
       </h1>
 
       <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 font-normal leading-relaxed mb-7 max-w-2xl mx-auto">
-        VTuber配信スタジオ・便利ユーティリティ・セキュリティツールから、FSRS忘却曲線モデル搭載の学習アプリまで、制作した全アプリを一覧から選んで詳細ページへ移動できます。
+        Google Play で実施中の <strong>Android クローズドβテスト</strong> と、無料インストーラーで今すぐ使える <strong>Windows デスクトップアプリ</strong> を分けてご案内しています。
       </p>
 
       <div class="flex flex-wrap items-center justify-center gap-3 mb-8">
-        <a href="#projects" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-700 hover:to-indigo-700 text-white font-bold text-sm flex items-center gap-2 shadow-md transition transform hover:scale-[1.02]">
-          <span>アプリ一覧を見る</span>
+        <a href="#beta" class="px-6 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-sm flex items-center gap-2 shadow-lg shadow-amber-500/25 transition transform hover:scale-[1.02]">
+          <span class="w-2.5 h-2.5 rounded-full bg-white animate-ping"></span>
+          <span>Android クローズドβテストに参加する</span>
           <i data-lucide="arrow-down" class="w-4 h-4"></i>
         </a>
-        <a href="#beta" class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-amber-700 dark:text-amber-400 font-bold text-sm border border-amber-300 dark:border-amber-700 flex items-center gap-2 shadow-sm transition">
-          <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
-          <span>Android βテスト参加方法</span>
+        <a href="#windows" class="px-5 py-3 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-50 dark:hover:bg-slate-800 text-sky-700 dark:text-sky-400 font-bold text-sm border border-sky-300 dark:border-sky-700 flex items-center gap-2 shadow-sm transition">
+          <i data-lucide="monitor" class="w-4 h-4"></i>
+          <span>Windows アプリ一覧を見る</span>
         </a>
       </div>
 
       <!-- Compact Summary Stats -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 p-3 rounded-2xl bg-white dark:bg-slate-900/90 border border-slate-200 dark:border-slate-800 shadow-sm max-w-2xl mx-auto">
         <div class="p-2 text-center">
-          <div class="text-xl sm:text-2xl font-extrabold text-sky-600 dark:text-sky-400"><span id="totalAppCount">7</span> Apps</div>
-          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">公開・開発中アプリ</div>
+          <div class="text-xl sm:text-2xl font-extrabold text-amber-600 dark:text-amber-400"><span id="androidBetaCount">4</span> Apps</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">Android β募集中</div>
         </div>
         <div class="p-2 text-center border-l border-slate-200 dark:border-slate-800">
-          <div class="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">Win / And</div>
-          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">Windows ＆ Android</div>
+          <div class="text-xl sm:text-2xl font-extrabold text-sky-600 dark:text-sky-400"><span id="windowsAppCount">4</span> Apps</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">Windows 無料公開中</div>
         </div>
         <div class="p-2 text-center border-l border-slate-200 dark:border-slate-800">
-          <div class="text-xl sm:text-2xl font-extrabold text-amber-600 dark:text-amber-400">FSRS / AI</div>
-          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">忘却曲線 ＆ 配信AI</div>
+          <div class="text-xl sm:text-2xl font-extrabold text-emerald-600 dark:text-emerald-400">1 Group</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">共通グループで全β体験</div>
         </div>
         <div class="p-2 text-center border-l border-slate-200 dark:border-slate-800">
           <div class="text-xl sm:text-2xl font-extrabold text-indigo-600 dark:text-indigo-400">Free</div>
-          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">無料インストーラー配布</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 font-medium">連絡不要・無料配布</div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Primary App Directory Grid -->
-  <section id="projects" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 dark:border-slate-800">
+  <!-- Priority Section 1: Android Closed Beta Testing -->
+  <section id="beta" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 dark:border-slate-800">
+    <div class="mb-7">
+      <div class="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-amber-600 dark:text-amber-400 font-bold mb-1.5">
+        <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+        <span>GOOGLE PLAY CLOSED BETA</span>
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight">Android クローズドβテスト参加案内</h2>
+      <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">まず下の①で共通Googleグループに参加し、気になるアプリの「② テスター承認」➜「③ Playストア」からお試しください。</p>
+    </div>
+
+    <!-- Onboarding Banner -->
+    <div class="p-6 sm:p-7 rounded-3xl bg-gradient-to-r from-amber-50/90 via-white to-orange-50/90 dark:from-amber-950/30 dark:via-slate-900/95 dark:to-orange-950/25 border-2 border-amber-400/70 dark:border-amber-600/50 shadow-md mb-8">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="space-y-2.5 max-w-2xl">
+          <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/70 text-amber-800 dark:text-amber-300 font-bold text-xs border border-amber-300 dark:border-amber-800">
+            🚀 Google Play クローズドβテスト参加手順（全Androidアプリ共通）
+          </div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-slate-100">共通Googleグループに1回参加するだけで全4アプリを試せます</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300 pt-1">
+            <div class="p-3 rounded-xl bg-white/90 dark:bg-slate-900/80 border border-amber-200 dark:border-amber-800/60">
+              <strong class="text-amber-700 dark:text-amber-400 block mb-0.5">STEP 1：共通グループへ参加</strong>
+              <span>右のボタンから Google グループに参加（連絡不要・出入り自由）</span>
+            </div>
+            <div class="p-3 rounded-xl bg-white/90 dark:bg-slate-900/80 border border-emerald-200 dark:border-emerald-800/60">
+              <strong class="text-emerald-700 dark:text-emerald-400 block mb-0.5">STEP 2：各アプリをインストール</strong>
+              <span>下のカードから <strong>「② テスト承認」➜「③ Playストア」</strong> で導入完了</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2.5 flex-shrink-0">
+          <a href="https://groups.google.com/u/3/g/study-app-tester" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-amber-500/25 transition transform hover:scale-[1.02] whitespace-nowrap">
+            <span>① テスター用Googleグループに参加</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+          <a href="https://x.com/ObenkyoRobo" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-white/90 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold text-xs border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-2 transition whitespace-nowrap">
+            <span>🤝 相互テスト相談・連絡 (@ObenkyoRobo)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dedicated Android Closed Beta Apps Grid (rendered by main.js) -->
+    <div id="androidBetaGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+  </section>
+
+  <!-- Section 2: Windows Desktop Apps -->
+  <section id="windows" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 dark:border-slate-800">
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
       <div>
-        <div class="text-xs font-mono uppercase tracking-widest text-sky-600 dark:text-sky-400 font-bold mb-1.5">App Directory</div>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight">制作アプリ一覧</h2>
-        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">各カードをクリックすると、詳しい機能紹介・スクリーンショット・ダウンロード用ページが開きます。</p>
+        <div class="text-xs font-mono uppercase tracking-widest text-sky-600 dark:text-sky-400 font-bold mb-1.5">WINDOWS DESKTOP APPS</div>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight">Windows 無料デスクトップアプリ</h2>
+        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">Windows 10 / 11 向け完全無料配布アプリ。各カードから機能詳細・インストーラー／ポータブル版のダウンロードページへ移動できます。</p>
       </div>
 
-      <!-- Filter Tabs -->
+      <!-- Filter Tabs (Windows Only) -->
       <div class="flex flex-wrap gap-1.5 p-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700">
-        <button data-filter="all" data-label="すべて" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-sky-700 dark:text-sky-400 border border-slate-200 dark:border-slate-700 shadow-sm transition">
+        <button data-win-filter="all" data-label="すべて" class="win-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-sky-700 dark:text-sky-400 border border-slate-200 dark:border-slate-700 shadow-sm transition">
           すべて
         </button>
-        <button data-filter="utility" data-label="ツール / 配信" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 border border-transparent hover:text-slate-900 dark:hover:text-slate-100 transition">
-          ツール / 配信
+        <button data-win-filter="utility" data-label="配信 / ツール" class="win-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 border border-transparent hover:text-slate-900 dark:hover:text-slate-100 transition">
+          配信 / ツール
         </button>
-        <button data-filter="security" data-label="セキュリティ" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 border border-transparent hover:text-slate-900 dark:hover:text-slate-100 transition">
+        <button data-win-filter="security" data-label="セキュリティ" class="win-filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 border border-transparent hover:text-slate-900 dark:hover:text-slate-100 transition">
           セキュリティ
         </button>
-        <button data-filter="flutter" data-label="忘却曲線 (SRS/FSRS)" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 border border-transparent hover:text-slate-900 dark:hover:text-slate-100 transition">
-          忘却曲線 (SRS/FSRS)
-        </button>
-        <button data-filter="ai" data-label="3D / タイマー" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-400 border border-transparent hover:text-slate-900 dark:hover:text-slate-100 transition">
-          3D / タイマー
-        </button>
       </div>
     </div>
 
-    <!-- Rendered dynamically by main.js -->
-    <div id="projectsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    <!-- Dedicated Windows Apps Grid (rendered by main.js) -->
+    <div id="windowsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
   </section>
 
-  <!-- Compact Android Closed Beta Participation Guide -->
-  <section id="beta" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 dark:border-slate-800">
-    <div class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-slate-900/90 border border-amber-300/80 dark:border-amber-600/40 shadow-md">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 pb-6 border-b border-slate-200 dark:border-slate-800">
-        <div class="space-y-2 max-w-2xl">
-          <div class="inline-flex items-center gap-1.5 px-3 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 font-bold text-xs border border-amber-300 dark:border-amber-800">
-            <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
-            Google Play クローズドβテスト参加手順（Androidアプリ共通）
-          </div>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-slate-100">共通Googleグループに1回参加するだけで全β版アプリを試せます</h2>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            <strong>STEP 1:</strong> 右のグループに参加 → <strong>STEP 2:</strong> 下の対象アプリの詳細ページから「テスト承認」➜「Playストア」でインストールできます（出入り自由・連絡不要）。
-          </p>
-        </div>
-
-        <a href="https://groups.google.com/u/3/g/study-app-tester" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 px-5 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-md shadow-amber-500/20 transition transform hover:scale-[1.02] whitespace-nowrap">
-          <span>① テスター用Googleグループに参加</span>
-          <i data-lucide="external-link" class="w-4 h-4"></i>
-        </a>
-      </div>
-
-      <div class="pt-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div class="flex flex-wrap items-center gap-2.5">
-          <span class="text-xs font-bold text-slate-500 dark:text-slate-400 mr-1">β公開中アプリ:</span>
-          <a href="app.html?id=mugen" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 transition">
-            <img src="assets/images/mugen_icon.png" alt="" class="w-5 h-5 rounded object-cover" />
-            <span>キオクノタスケ</span>
-          </a>
-          <a href="app.html?id=install_vocab" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 hover:bg-teal-50 dark:hover:bg-teal-950/40 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 transition">
-            <img src="assets/images/install_icon.png" alt="" class="w-5 h-5 rounded object-cover" />
-            <span>インストール英単語</span>
-          </a>
-          <a href="app.html?id=cloppy" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 hover:bg-amber-50 dark:hover:bg-amber-950/40 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 transition">
-            <img src="assets/images/cloppy_icon.png" alt="" class="w-5 h-5 rounded object-cover" />
-            <span>Cloppy</span>
-          </a>
-          <a href="app.html?id=xcleanbot" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 hover:bg-sky-50 dark:hover:bg-sky-950/40 border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-800 dark:text-slate-200 transition">
-            <img src="assets/images/xcleanbot_icon.png" alt="" class="w-5 h-5 rounded object-cover" />
-            <span>X Clean Bot</span>
-          </a>
-        </div>
-
-        <a href="https://x.com/ObenkyoRobo" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 font-bold text-xs border border-slate-200 dark:border-slate-700 flex items-center justify-center gap-2 transition whitespace-nowrap self-start lg:self-auto">
-          <span>🤝 相互テスト相談・連絡 (@ObenkyoRobo)</span>
-        </a>
-      </div>
+  <!-- Section 3: Coming Soon / In Development -->
+  <section id="in-dev" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto border-t border-slate-200 dark:border-slate-800">
+    <div class="mb-6">
+      <div class="text-xs font-mono uppercase tracking-widest text-indigo-600 dark:text-indigo-400 font-bold mb-1.5">COMING SOON</div>
+      <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight">開発中プロジェクト</h2>
+      <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mt-1">現在制作・調整を進めているプロトタイプアプリです。</p>
     </div>
+
+    <div id="inDevGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
   </section>
 
   <!-- Philosophy / Highlights -->
@@ -367,8 +371,8 @@
         <p>© 2026 お勉強ロボ (Obenkyou Robo). All rights reserved.</p>
       </div>
       <div class="flex flex-wrap items-center justify-center gap-5">
-        <a href="#projects" class="hover:text-slate-900 dark:hover:text-slate-200 transition">制作アプリ一覧</a>
-        <a href="#beta" class="hover:text-slate-900 dark:hover:text-slate-200 transition">Closed β</a>
+        <a href="#beta" class="hover:text-amber-600 dark:hover:text-amber-400 transition font-semibold">Android βテスト</a>
+        <a href="#windows" class="hover:text-sky-600 dark:hover:text-sky-400 transition">Windows アプリ</a>
         <a href="#techstack" class="hover:text-slate-900 dark:hover:text-slate-200 transition">Tech Stack</a>
         <a href="terms.html" class="hover:text-sky-600 dark:hover:text-sky-400 transition font-medium">利用規約</a>
         <a href="privacy.html" class="hover:text-amber-700 dark:hover:text-amber-400 transition font-medium">Privacy Policy</a>
@@ -379,7 +383,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="assets/js/projects.js?v=20261210_hub"></script>
-  <script src="assets/js/main.js?v=20261210_hub"></script>
+  <script src="assets/js/projects.js?v=20261210_beta_first"></script>
+  <script src="assets/js/main.js?v=20261210_beta_first"></script>
 </body>
 </html>

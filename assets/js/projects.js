@@ -10,6 +10,9 @@ const projectsData = [
     subtitle: "「自作2D立ち絵・3D VRMをかんたん登録」— アバター合成・ボイチェン・読上げ・配信までこれ1本で完結するVTuber配信スタジオ",
     category: "utility",
     categoryLabel: "Windows / VTuberライブ配信スタジオ",
+    platforms: ["windows"],
+    windowsStatus: "Windows 10/11 公開中",
+    windowsLabel: "VTuberライブ配信スタジオ",
     status: "Windows版 公開中 (無料DL)",
     statusType: "release",
     featured: true,
@@ -90,6 +93,9 @@ const projectsData = [
     subtitle: "「元フォルダーに別名保存」— ドラッグ＆ドロップで一瞬クロップ・リサイズ、複数枚の一括処理に対応したスマート画像加工ツール",
     category: "utility",
     categoryLabel: "Windows ＆ Android / 画像加工ツール",
+    platforms: ["android-beta", "windows"],
+    windowsStatus: "Windows 10/11 公開中",
+    windowsLabel: "画像クロップ・リサイズツール",
     status: "Win公開中 ＆ Android βテスト中",
     statusType: "release",
     featured: true,
@@ -104,56 +110,60 @@ const projectsData = [
     betaInfo: {
       isRecruiting: true,
       badgeText: "📱 Android版 Google Play クローズドβテスト実施中",
+      packageId: "jp.obenkyorobo.cloppy",
+      androidLabel: "Android / 画像加工ツール",
+      androidSummary: "スマホで撮った写真やスクショをサッと切り抜き＆リサイズ。共有メニューやカメラからすぐ起動し、元フォルダーへ自動連番で別名保存できます。",
       groupUrl: "https://groups.google.com/u/3/g/study-app-tester",
       testingUrl: "https://play.google.com/apps/testing/jp.obenkyorobo.cloppy",
       playStoreUrl: "https://play.google.com/store/apps/details?id=jp.obenkyorobo.cloppy",
     },
     summary: "撮影した写真や拾った画像を最も手軽に切り抜き＆リサイズ。面倒な保存先選びは不要、元画像と同じフォルダーへ自動連番で別名保存。保存完了ダイアログからワンクリックでフォルダーを開くエクスプローラー連携機能も搭載。",
     description: `
-      <div class="p-4 rounded-xl bg-gradient-to-r from-amber-50 via-white to-orange-50 dark:from-amber-950/40 dark:via-slate-900 dark:to-orange-950/40 border border-amber-300 dark:border-amber-700/60 mb-6 text-slate-800 dark:text-slate-200">
+      <div class="p-4 rounded-xl bg-gradient-to-r from-amber-50 via-white to-emerald-50 dark:from-amber-950/40 dark:via-slate-900 dark:to-emerald-950/40 border border-amber-300 dark:border-amber-700/60 mb-4 text-slate-800 dark:text-slate-200">
         <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
           <div class="flex items-center gap-2 text-amber-700 dark:text-amber-400 font-bold text-sm">
             <span class="w-2.5 h-2.5 rounded-full bg-amber-500 animate-ping"></span>
-            <span>✂️ Windows 公開中 ＆ Android Play βテスト中（完全無料）</span>
+            <span>📱 Android版 Google Play クローズドβテスト（優先案内・完全無料）</span>
           </div>
-          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700 font-mono">v1.0.0 Official Release</span>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700 font-mono">jp.obenkyorobo.cloppy</span>
         </div>
         <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
-          「スクショや写真をサクッと切り抜きたいだけなのに、保存先を毎回聞かれて面倒」「誤って元画像を上書きしてしまった」「カメラで撮った元画像がどこに行ったかわからない」——そんな日々の写真編集の小さなストレスをすべて解消するために生まれた、<strong>超軽量スマート画像切り抜き・リサイズツール</strong>です。
+          スマートフォンで撮った写真やスクリーンショットを、共有メニューやカメラからそのまま素早くクロップ＆リサイズ。まずは Google Play クローズドβテストからご参加いただけます（連絡不要・出入り自由）。
+        </p>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="https://groups.google.com/u/3/g/study-app-tester" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 transition">① Googleグループ参加</a>
+          <a href="https://play.google.com/apps/testing/jp.obenkyorobo.cloppy" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white text-xs font-extrabold shadow-md shadow-amber-500/20 transition">② Webでテスター承認</a>
+          <a href="https://play.google.com/store/apps/details?id=jp.obenkyorobo.cloppy" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-xs font-bold shadow-sm transition">③ Google Playで見る ↗</a>
+          <a href="assets/downloads/Cloppy_Android.apk" download class="px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800/80 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-[11px] font-medium border border-slate-200 dark:border-slate-700 transition">補助: APK直接DL (.apk)</a>
+        </div>
+      </div>
+
+      <div class="p-4 rounded-xl bg-gradient-to-r from-slate-50 via-white to-sky-50 dark:from-slate-900 dark:via-slate-900 dark:to-sky-950/30 border border-slate-300 dark:border-slate-700 mb-6 text-slate-800 dark:text-slate-200">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+          <div class="flex items-center gap-2 text-sky-700 dark:text-sky-400 font-bold text-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            <span>💻 Windows デスクトップ版（完全無料・公開中）</span>
+          </div>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/60 text-sky-800 dark:text-sky-300 border border-sky-300 dark:border-sky-700 font-mono">v1.0.0 Windows Release</span>
+        </div>
+        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+          「スクショや写真をサクッと切り抜きたいだけなのに、保存先を毎回聞かれて面倒」「誤って元画像を上書きしてしまった」——そんな日々の写真編集の小さなストレスを解消する、<strong>Windows向け超軽量スマート画像切り抜き・リサイズツール</strong>です。
         </p>
         <div class="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-700/50 text-[11px] text-slate-700 dark:text-slate-300 mb-3">
           💡 <strong>WindowsでSmartScreen（青い保護画面）を回避する方法：</strong><br>
           下の<strong>「推奨インストーラーパック (.zip)」</strong>を解凍し、中の <code>1_インストール開始 (SmartScreen回避).bat</code> を実行すると保護画面なしでそのまま起動します（単体 <code>.exe</code> を直接開いた場合は<strong>［詳細情報］➜［実行］</strong>をクリックしてください）。
         </div>
         <div class="flex flex-wrap gap-2.5">
-          <a href="assets/downloads/Cloppy_Installer.zip" download class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-amber-600/20 transition transform hover:scale-105">
+          <a href="assets/downloads/Cloppy_Installer.zip" download class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-sky-600 to-indigo-600 hover:from-sky-700 hover:to-indigo-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-sky-600/20 transition transform hover:scale-105">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
             <span>推奨インストーラーパック (.zip)</span>
           </a>
-          <a href="assets/downloads/Cloppy_Setup.exe" download class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-amber-700 dark:text-amber-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <a href="assets/downloads/Cloppy_Setup.exe" download class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-sky-700 dark:text-sky-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>単体インストーラー (.exe)</span>
           </a>
           <a href="assets/downloads/Cloppy_Portable.zip" download class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>ポータブル版 (.zip)</span>
           </a>
-          <a href="assets/downloads/Cloppy_Android.apk" download class="px-3.5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-semibold text-xs flex items-center gap-1.5 transition shadow-sm">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
-            <span>Android APK (.apk)</span>
-          </a>
-        </div>
-        <div class="mt-3 pt-3 border-t border-amber-200/70 dark:border-amber-800/50">
-          <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
-            <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              📱 Android版 Google Play クローズドβテスト実施中
-            </span>
-            <span class="text-[10px] font-mono text-slate-500 dark:text-slate-400">jp.obenkyorobo.cloppy</span>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <a href="https://groups.google.com/u/3/g/study-app-tester" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-[11px] font-semibold border border-slate-300 dark:border-slate-700 transition">① Googleグループ参加</a>
-            <a href="https://play.google.com/apps/testing/jp.obenkyorobo.cloppy" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-amber-50 dark:bg-amber-950/60 hover:bg-amber-100 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-300 text-[11px] font-semibold border border-amber-300 dark:border-amber-700 transition">② Webでテスター承認</a>
-            <a href="https://play.google.com/store/apps/details?id=jp.obenkyorobo.cloppy" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-[11px] font-bold shadow-sm transition">③ Google Playで見る ↗</a>
-          </div>
         </div>
       </div>
 
@@ -203,6 +213,9 @@ const projectsData = [
     subtitle: "「公式アーカイブ活用 ＆ BAN防止ガード搭載」— X（旧Twitter）過去投稿一括削除・整理ツール",
     category: "utility",
     categoryLabel: "Windows ＆ Android / X整理ツール",
+    platforms: ["android-beta", "windows"],
+    windowsStatus: "Windows 10/11 公開中",
+    windowsLabel: "X過去投稿一括整理ツール",
     status: "Win公開中 ＆ Android βテスト中",
     statusType: "release",
     featured: true,
@@ -216,22 +229,43 @@ const projectsData = [
     betaInfo: {
       isRecruiting: true,
       badgeText: "📱 Android版 Google Play クローズドβテスト実施中",
+      packageId: "jp.obenkyorobo.xcleanbot",
+      androidLabel: "Android / X整理ツール",
+      androidSummary: "X公式アーカイブ解析＋多重BAN防止ガードレール搭載。Android端末から安全に過去ポストをフィルタリング＆一括整理できます。",
       groupUrl: "https://groups.google.com/u/3/g/study-app-tester",
       testingUrl: "https://play.google.com/apps/testing/jp.obenkyorobo.xcleanbot",
       playStoreUrl: "https://play.google.com/store/apps/details?id=jp.obenkyorobo.xcleanbot",
     },
     summary: "X公式アーカイブ（ZIP）を活用して通信規制（Rate Limit）を受けずに全投稿を抽出。人間の操作を模したランダム遅延や定期休憩、1日安全上限など多重のBAN防止物理ガードレールを搭載した、安全第一の過去ポスト一括クリーンツール。",
     description: `
-      <div class="p-4 rounded-xl bg-gradient-to-r from-sky-50 via-white to-cyan-50 dark:from-sky-950/40 dark:via-slate-900 dark:to-cyan-950/40 border border-sky-300 dark:border-sky-700/60 mb-6 text-slate-800 dark:text-slate-200">
+      <div class="p-4 rounded-xl bg-gradient-to-r from-amber-50 via-white to-emerald-50 dark:from-amber-950/40 dark:via-slate-900 dark:to-emerald-950/40 border border-amber-300 dark:border-amber-700/60 mb-4 text-slate-800 dark:text-slate-200">
         <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
-          <div class="flex items-center gap-2 text-sky-700 dark:text-sky-400 font-bold text-sm">
-            <span class="w-2.5 h-2.5 rounded-full bg-sky-500 animate-ping"></span>
-            <span>🛡️ Windows 公開中 ＆ Android Play βテスト中（完全無料）</span>
+          <div class="flex items-center gap-2 text-amber-700 dark:text-amber-400 font-bold text-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-amber-500 animate-ping"></span>
+            <span>📱 Android版 Google Play クローズドβテスト（優先案内・完全無料）</span>
           </div>
-          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/60 text-sky-800 dark:text-sky-300 border border-sky-300 dark:border-sky-700 font-mono">v1.0.0 Official Release</span>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-300 border border-amber-300 dark:border-amber-700 font-mono">jp.obenkyorobo.xcleanbot</span>
         </div>
         <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
-          「就活や転職、アカウント整理のために過去のポストを一括削除したいけれど、ツールを使ってアカウントが凍結（BAN）されるのが怖い」「APIの制限で数十件しか消せない」——そんな不安を徹底的に解消するために開発された、<strong>アカウント保護最優先の過去ログ整理ツール</strong>です。
+          スマートフォン単体で X 公式アーカイブ（ZIP）を読み込み、BAN防止ガードレール付きで安全に過去ポストを整理できます。Google Play クローズドβテストへのご参加をお待ちしています（連絡不要・出入り自由）。
+        </p>
+        <div class="flex flex-wrap items-center gap-2">
+          <a href="https://groups.google.com/u/3/g/study-app-tester" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-semibold border border-slate-300 dark:border-slate-700 transition">① Googleグループ参加</a>
+          <a href="https://play.google.com/apps/testing/jp.obenkyorobo.xcleanbot" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white text-xs font-extrabold shadow-md shadow-amber-500/20 transition">② Webでテスター承認</a>
+          <a href="https://play.google.com/store/apps/details?id=jp.obenkyorobo.xcleanbot" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-xs font-bold shadow-sm transition">③ Google Playで見る ↗</a>
+        </div>
+      </div>
+
+      <div class="p-4 rounded-xl bg-gradient-to-r from-slate-50 via-white to-sky-50 dark:from-slate-900 dark:via-slate-900 dark:to-sky-950/30 border border-slate-300 dark:border-slate-700 mb-6 text-slate-800 dark:text-slate-200">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+          <div class="flex items-center gap-2 text-sky-700 dark:text-sky-400 font-bold text-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            <span>💻 Windows デスクトップ版（完全無料・公開中）</span>
+          </div>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-sky-100 dark:bg-sky-900/60 text-sky-800 dark:text-sky-300 border border-sky-300 dark:border-sky-700 font-mono">v1.0.0 Windows Release</span>
+        </div>
+        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+          「就活や転職、アカウント整理のために過去のポストを一括削除したいけれど、凍結（BAN）が怖い」——そんな不安を解消する<strong>アカウント保護最優先のWindows向け過去ログ整理ツール</strong>です。
         </p>
         <div class="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-700/50 text-[11px] text-slate-700 dark:text-slate-300 mb-3">
           💡 <strong>SmartScreen（青い保護画面）を回避する方法：</strong><br>
@@ -248,20 +282,6 @@ const projectsData = [
           <a href="assets/downloads/XCleanBot_Portable.zip" download class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>ポータブル版 (.zip)</span>
           </a>
-        </div>
-        <div class="mt-3 pt-3 border-t border-sky-200/70 dark:border-sky-800/50">
-          <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
-            <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-              📱 Android版 Google Play クローズドβテスト実施中
-            </span>
-            <span class="text-[10px] font-mono text-slate-500 dark:text-slate-400">jp.obenkyorobo.xcleanbot</span>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <a href="https://groups.google.com/u/3/g/study-app-tester" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 text-[11px] font-semibold border border-slate-300 dark:border-slate-700 transition">① Googleグループ参加</a>
-            <a href="https://play.google.com/apps/testing/jp.obenkyorobo.xcleanbot" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-sky-50 dark:bg-sky-950/60 hover:bg-sky-100 dark:hover:bg-sky-900/60 text-sky-800 dark:text-sky-300 text-[11px] font-semibold border border-sky-300 dark:border-sky-700 transition">② Webでテスター承認</a>
-            <a href="https://play.google.com/store/apps/details?id=jp.obenkyorobo.xcleanbot" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white text-[11px] font-bold shadow-sm transition">③ Google Playで見る ↗</a>
-          </div>
         </div>
       </div>
 
@@ -316,6 +336,9 @@ const projectsData = [
     subtitle: "「回線を止めれば、PCつけっぱなしでも絶対に侵入されない」— 画面端に潜む半透明ポート＆回線ロックダウンスイッチャー",
     category: "security",
     categoryLabel: "Windows / 鉄壁回線スイッチャー",
+    platforms: ["windows"],
+    windowsStatus: "Windows 10/11 公開中",
+    windowsLabel: "常駐ポート＆回線スイッチャー",
     status: "Windows版 公開中 (無料DL)",
     statusType: "release",
     featured: true,
@@ -407,6 +430,7 @@ const projectsData = [
     subtitle: "新課程全18科目対応・FSRS記憶定着アルゴリズム暗記＆演習アプリ",
     category: "flutter",
     categoryLabel: "FSRS / 忘却曲線演習",
+    platforms: ["android-beta"],
     status: "クローズドβ募集中",
     statusType: "beta",
     featured: true,
@@ -418,6 +442,8 @@ const projectsData = [
     betaInfo: {
       isRecruiting: true,
       badgeText: "🚀 Google Play クローズドβテスト実施中",
+      packageId: "jp.obenkyorobo.exam_prep",
+      androidLabel: "Android / FSRS 大学入試演習",
       groupUrl: "https://groups.google.com/u/3/g/study-app-tester",
       testingUrl: "https://play.google.com/apps/testing/jp.obenkyorobo.exam_prep",
       playStoreUrl: "https://play.google.com/store/apps/details?id=jp.obenkyorobo.exam_prep",
@@ -532,6 +558,7 @@ const projectsData = [
     subtitle: "脳科学×FSRS忘却曲線・目標日数からノルマ自動逆算＆3段階特訓アプリ",
     category: "flutter",
     categoryLabel: "FSRS / 語彙定着サイクル",
+    platforms: ["android-beta"],
     status: "クローズドβ募集中",
     statusType: "beta",
     featured: true,
@@ -543,6 +570,8 @@ const projectsData = [
     betaInfo: {
       isRecruiting: true,
       badgeText: "🚀 Google Play クローズドβテスト実施中",
+      packageId: "jp.obenkyorobo.install_vocab",
+      androidLabel: "Android / FSRS 語彙特訓",
       groupUrl: "https://groups.google.com/u/3/g/study-app-tester",
       testingUrl: "https://play.google.com/apps/testing/jp.obenkyorobo.install_vocab",
       playStoreUrl: "https://play.google.com/store/apps/details?id=jp.obenkyorobo.install_vocab",
@@ -640,6 +669,7 @@ const projectsData = [
     subtitle: "3Dアバター × ポモドーロ集中タイマー・学習習慣化パートナー",
     category: "ai",
     categoryLabel: "3D Partner / 習慣化タイマー",
+    platforms: ["in-dev"],
     status: "開発中",
     featured: false,
     accentColor: "from-sky-400 via-indigo-500 to-purple-600",
@@ -761,41 +791,110 @@ window.PortfolioCommon = {
     });
   },
 
-  populateAppMenus(projects, activeId = "") {
+  populateAppMenus(projects, activeId = "", activePlatform = "") {
+    const betaOrder = ["mugen", "install_vocab", "cloppy", "xcleanbot"];
+    const androidApps = projects
+      .filter((p) => (p.platforms || []).includes("android-beta"))
+      .sort((a, b) => {
+        const ia = betaOrder.indexOf(a.id);
+        const ib = betaOrder.indexOf(b.id);
+        return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib);
+      });
+    const windowsApps = projects.filter((p) => (p.platforms || []).includes("windows"));
+    const inDevApps = projects.filter((p) => (p.platforms || []).includes("in-dev"));
+
+    const navGroups = [
+      {
+        title: "📱 Android クローズドβ",
+        titleCls: "text-amber-600 dark:text-amber-400",
+        platformParam: "android",
+        items: androidApps,
+        labelFn: (p) => (p.betaInfo && p.betaInfo.androidLabel) || p.categoryLabel,
+      },
+      {
+        title: "💻 Windows アプリ",
+        titleCls: "text-sky-600 dark:text-sky-400",
+        platformParam: "windows",
+        items: windowsApps,
+        labelFn: (p) => p.windowsLabel || p.categoryLabel,
+      },
+      {
+        title: "🧪 開発中",
+        titleCls: "text-slate-500 dark:text-slate-400",
+        platformParam: "",
+        items: inDevApps,
+        labelFn: (p) => p.categoryLabel,
+      },
+    ];
+
     const navList = document.getElementById("navAppLinks");
     if (navList) {
-      navList.innerHTML = projects.map(p => {
-        const activeCls = p.id === activeId
-          ? "bg-sky-50/90 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-800"
-          : "hover:bg-slate-100/80 dark:hover:bg-slate-800/70";
-        return `
-          <a href="app.html?id=${encodeURIComponent(p.id)}" class="flex items-center gap-3 p-2 rounded-xl ${activeCls} transition group/item">
-            <img src="${p.icon}" class="w-8 h-8 rounded-lg object-cover border border-slate-200 dark:border-slate-700 flex-shrink-0" alt="${p.title}" />
-            <div class="min-w-0 flex-1">
-              <div class="text-xs font-bold text-slate-900 dark:text-slate-100 group-hover/item:text-sky-600 dark:group-hover/item:text-sky-400 truncate">${p.title}</div>
-              <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${p.categoryLabel}</div>
+      navList.innerHTML = navGroups
+        .filter((g) => g.items.length > 0)
+        .map((g, idx) => {
+          const itemsHtml = g.items
+            .map((p) => {
+              const isMatch = p.id === activeId && (!activePlatform || !g.platformParam || activePlatform === g.platformParam);
+              const activeCls = isMatch
+                ? "bg-amber-50/90 dark:bg-amber-950/50 border border-amber-200 dark:border-amber-800"
+                : "hover:bg-slate-100/80 dark:hover:bg-slate-800/70";
+              const href = g.platformParam
+                ? `app.html?id=${encodeURIComponent(p.id)}&platform=${encodeURIComponent(g.platformParam)}`
+                : `app.html?id=${encodeURIComponent(p.id)}`;
+              return `
+                <a href="${href}" class="flex items-center gap-3 p-2 rounded-xl ${activeCls} transition group/item">
+                  <img src="${p.icon}" class="w-7 h-7 rounded-lg object-cover border border-slate-200 dark:border-slate-700 flex-shrink-0" alt="${p.title}" />
+                  <div class="min-w-0 flex-1">
+                    <div class="text-xs font-bold text-slate-900 dark:text-slate-100 group-hover/item:text-amber-600 dark:group-hover/item:text-amber-400 truncate">${p.title}</div>
+                    <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${g.labelFn(p)}</div>
+                  </div>
+                </a>
+              `;
+            })
+            .join("");
+          return `
+            <div class="${idx > 0 ? "pt-2 mt-1 border-t border-slate-100 dark:border-slate-800/80" : ""}">
+              <div class="px-2 py-1 text-[10px] font-extrabold uppercase tracking-wider ${g.titleCls}">${g.title}</div>
+              <div class="space-y-0.5">${itemsHtml}</div>
             </div>
-          </a>
-        `;
-      }).join("");
+          `;
+        })
+        .join("");
     }
 
     const mobList = document.getElementById("mobileAppLinks");
     if (mobList) {
-      mobList.innerHTML = projects.map(p => {
-        const activeCls = p.id === activeId
-          ? "border-sky-400 dark:border-sky-600 bg-sky-50/80 dark:bg-sky-950/40"
-          : "border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 hover:bg-slate-100 dark:hover:bg-slate-800";
-        return `
-          <a href="app.html?id=${encodeURIComponent(p.id)}" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-xl border ${activeCls} transition">
-            <img src="${p.icon}" class="w-8 h-8 rounded-lg object-cover border border-slate-200 dark:border-slate-700 flex-shrink-0" alt="" />
-            <div class="min-w-0">
-              <div class="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">${p.title}</div>
-              <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${p.status}</div>
+      mobList.innerHTML = navGroups
+        .filter((g) => g.items.length > 0)
+        .map((g) => {
+          const itemsHtml = g.items
+            .map((p) => {
+              const isMatch = p.id === activeId && (!activePlatform || !g.platformParam || activePlatform === g.platformParam);
+              const activeCls = isMatch
+                ? "border-amber-400 dark:border-amber-600 bg-amber-50/80 dark:bg-amber-950/40"
+                : "border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 hover:bg-slate-100 dark:hover:bg-slate-800";
+              const href = g.platformParam
+                ? `app.html?id=${encodeURIComponent(p.id)}&platform=${encodeURIComponent(g.platformParam)}`
+                : `app.html?id=${encodeURIComponent(p.id)}`;
+              return `
+                <a href="${href}" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-xl border ${activeCls} transition">
+                  <img src="${p.icon}" class="w-8 h-8 rounded-lg object-cover border border-slate-200 dark:border-slate-700 flex-shrink-0" alt="" />
+                  <div class="min-w-0">
+                    <div class="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">${p.title}</div>
+                    <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${g.labelFn(p)}</div>
+                  </div>
+                </a>
+              `;
+            })
+            .join("");
+          return `
+            <div class="col-span-full space-y-2">
+              <div class="text-[11px] font-extrabold uppercase tracking-wider px-1 ${g.titleCls}">${g.title}</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">${itemsHtml}</div>
             </div>
-          </a>
-        `;
-      }).join("");
+          `;
+        })
+        .join("");
     }
   }
 };
