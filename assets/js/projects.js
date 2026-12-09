@@ -7,7 +7,7 @@ const projectsData = [
   {
     id: "vhaishin",
     title: "V-Haishin_Studio",
-    subtitle: "「立ち絵・VRM・ボイチェン・読上げ・配信までこれ1本」— 公式サンプル「レイダーパン子」同梱のオールインワンVTuber配信スタジオ",
+    subtitle: "「自作2D立ち絵・3D VRMをかんたん登録」— アバター合成・ボイチェン・読上げ・配信までこれ1本で完結するVTuber配信スタジオ",
     category: "utility",
     categoryLabel: "Windows / VTuberライブ配信スタジオ",
     status: "Windows版 公開中 (無料DL)",
@@ -26,7 +26,7 @@ const projectsData = [
         <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
           <div class="flex items-center gap-2 text-orange-700 dark:text-orange-400 font-bold text-sm">
             <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
-            <span>🎙️ Windows 10 / 11 対応（完全無料・サンプル「レイダーパン子」同梱）</span>
+            <span>🎙️ Windows 10 / 11 対応（完全無料・2D立ち絵 / 3D VRM両対応）</span>
           </div>
           <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-900/60 text-orange-800 dark:text-orange-300 border border-orange-300 dark:border-orange-700 font-mono">v1.0.0 Official Release</span>
         </div>
@@ -53,7 +53,7 @@ const projectsData = [
 
       <h4 class="text-slate-900 dark:text-slate-100 font-bold mb-2">✨ 主な機能 ＆ 配信ワークフロー</h4>
       <ul class="list-disc list-inside space-y-1.5 text-slate-600 dark:text-slate-300 mb-4 text-xs sm:text-sm">
-        <li><strong>2D立ち絵 ＆ 3D VRM＋Webカメラ顔トラッキング:</strong> サンプルアバター「レイダーパン子」を初期収録。ガイド付きウィザードで自作の2D画像やVRoid Studio等の <code>.vrm</code> モデルも簡単に追加でき、顔トラッキングやまばたき・口パクに連動します。</li>
+        <li><strong>自作2D立ち絵 ＆ 3D VRM をかんたん登録＋顔トラッキング:</strong> ガイド付きウィザードで基本表情だけの2D立ち絵（あとから表情差分を追加可能）や VRoid Studio 等の <code>.vrm</code> モデルをドラッグ＆ドロップで自動認識。キャラ単位でワンクリック切替でき、Webカメラの顔トラ・まばたき・口パクに連動します。</li>
         <li><strong>声質補正DSP・リアルタイムボイチェン・音声試聴テスト:</strong> 声の明瞭度補正や話している間だけゲーム音を下げる自動ダッキングに加え、録音→テスト再生・AI音声・コメント読み上げのワンクリック試聴を搭載。</li>
         <li><strong>VOICEVOXコメント読み上げ ＆ Gemini AIラジオ相方:</strong> YouTube Live / Twitch のチャット取得・自動読み上げ・来訪者お迎え挨拶に対応。AIにゲーム画面を見せておしゃべりするモードも備えています。</li>
         <li><strong>サーバー不要 P2P コラボ通話 ＆ 透過HUDオーバーレイ:</strong> 接続コードを共有するだけで配信者同士の声とアバターを並べて共演できるWebRTC P2Pコラボ、ゲーム中もコメントや同接を確認できるクリック透過HUDを内蔵。</li>
@@ -65,16 +65,16 @@ const projectsData = [
     demoLabel: "インストーラー DL",
     metrics: [
       { label: "対応OS", value: "Windows 10 / 11 (64bit)" },
-      { label: "アバター", value: "2D立ち絵（パン子同梱）＋ 3D VRM" },
+      { label: "アバター", value: "自作2D立ち絵 ＆ 3D VRM 簡単登録" },
       { label: "音声機能", value: "声質補正DSP / ボイチェン / VOICEVOX" },
       { label: "配信連携", value: "YouTube / Twitch 同時・P2Pコラボ" }
     ],
     screenshots: [
       {
         title: "V-Haishin_Studio メイン配信ダッシュボード",
-        tag: "メインUI（パン子）",
+        tag: "メインダッシュボード",
         src: "assets/images/vhaishin_main.png",
-        caption: "3レイヤープレビュー合成（パン子サンプル）、音声バランスバー、コメント・システムログ2タブ、同接・配信制御をすっきり整理したダークテーマUI。"
+        caption: "ゲーム・背景・2D/3Dアバターの3レイヤー合成プレビュー、音声バランスバー、コメント・システムログ2タブ、同接・配信制御をすっきり整理したダークテーマUI。"
       },
       {
         title: "音声・声質補正・音量テスト設定画面",
