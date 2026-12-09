@@ -100,6 +100,7 @@ const projectsData = [
     installerUrl: "assets/downloads/Cloppy_Installer.zip",
     rawExeUrl: "assets/downloads/Cloppy_Setup.exe",
     portableUrl: "assets/downloads/Cloppy_Portable.zip",
+    androidApkUrl: "assets/downloads/Cloppy_Android.apk",
     betaInfo: {
       isRecruiting: true,
       badgeText: "📱 Android版 Google Play クローズドβテスト実施中",
@@ -705,3 +706,96 @@ const projectsData = [
     ]
   }
 ];
+
+// Shared navigation, theme, and dropdown helpers for index.html & app.html
+window.PortfolioCommon = {
+  initTheme() {
+    const toggleBtns = document.querySelectorAll("#themeToggleBtn, .theme-toggle-btn");
+    toggleBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const isDark = document.documentElement.classList.toggle("dark");
+        localStorage.setItem("theme", isDark ? "dark" : "light");
+        if (window.lucide) lucide.createIcons();
+      });
+    });
+  },
+
+  initMobileMenu() {
+    const menuBtn = document.getElementById("mobileMenuBtn");
+    const drawer = document.getElementById("mobileMenuDrawer");
+    const openIcon = document.getElementById("menuOpenIcon");
+    const closeIcon = document.getElementById("menuCloseIcon");
+    if (!menuBtn || !drawer) return;
+
+    function toggleMenu(show) {
+      const isOpen = !drawer.classList.contains("hidden");
+      const willOpen = show !== undefined ? show : !isOpen;
+      drawer.classList.toggle("hidden", !willOpen);
+      if (openIcon) openIcon.classList.toggle("hidden", willOpen);
+      if (closeIcon) closeIcon.classList.toggle("hidden", !willOpen);
+    }
+
+    menuBtn.addEventListener("click", () => toggleMenu());
+    drawer.addEventListener("click", (e) => {
+      if (e.target.closest(".mobile-nav-link")) toggleMenu(false);
+    });
+    window.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") toggleMenu(false);
+    });
+  },
+
+  initDropdown() {
+    const dropdown = document.getElementById("featuredAppsDropdown");
+    if (!dropdown) return;
+    const btn = dropdown.querySelector("button");
+    if (!btn) return;
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      dropdown.classList.toggle("is-open");
+    });
+    document.addEventListener("click", (e) => {
+      if (!dropdown.contains(e.target)) dropdown.classList.remove("is-open");
+    });
+    dropdown.addEventListener("click", (e) => {
+      if (e.target.closest("a")) dropdown.classList.remove("is-open");
+    });
+  },
+
+  populateAppMenus(projects, activeId = "") {
+    const navList = document.getElementById("navAppLinks");
+    if (navList) {
+      navList.innerHTML = projects.map(p => {
+        const activeCls = p.id === activeId
+          ? "bg-sky-50/90 dark:bg-sky-950/50 border border-sky-200 dark:border-sky-800"
+          : "hover:bg-slate-100/80 dark:hover:bg-slate-800/70";
+        return `
+          <a href="app.html?id=${encodeURIComponent(p.id)}" class="flex items-center gap-3 p-2 rounded-xl ${activeCls} transition group/item">
+            <img src="${p.icon}" class="w-8 h-8 rounded-lg object-cover border border-slate-200 dark:border-slate-700 flex-shrink-0" alt="${p.title}" />
+            <div class="min-w-0 flex-1">
+              <div class="text-xs font-bold text-slate-900 dark:text-slate-100 group-hover/item:text-sky-600 dark:group-hover/item:text-sky-400 truncate">${p.title}</div>
+              <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${p.categoryLabel}</div>
+            </div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    const mobList = document.getElementById("mobileAppLinks");
+    if (mobList) {
+      mobList.innerHTML = projects.map(p => {
+        const activeCls = p.id === activeId
+          ? "border-sky-400 dark:border-sky-600 bg-sky-50/80 dark:bg-sky-950/40"
+          : "border-slate-200/80 dark:border-slate-800 bg-slate-50 dark:bg-slate-800/60 hover:bg-slate-100 dark:hover:bg-slate-800";
+        return `
+          <a href="app.html?id=${encodeURIComponent(p.id)}" class="mobile-nav-link flex items-center gap-2.5 p-2.5 rounded-xl border ${activeCls} transition">
+            <img src="${p.icon}" class="w-8 h-8 rounded-lg object-cover border border-slate-200 dark:border-slate-700 flex-shrink-0" alt="" />
+            <div class="min-w-0">
+              <div class="text-xs font-bold text-slate-900 dark:text-slate-100 truncate">${p.title}</div>
+              <div class="text-[10px] text-slate-500 dark:text-slate-400 truncate">${p.status}</div>
+            </div>
+          </a>
+        `;
+      }).join("");
+    }
+  }
+};
