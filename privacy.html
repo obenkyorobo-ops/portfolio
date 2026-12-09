@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>プライバシーポリシー | お勉強ロボ (Obenkyou Robo)</title>
-  <meta name="description" content="屋号「お勉強ロボ」が提供・配信するすべてのアプリケーション（キオクノタスケ、インストール英単語等）における共通プライバシーポリシーです。">
+  <meta name="description" content="屋号「お勉強ロボ」が提供・配信するすべてのアプリケーション（V-Haishin_Studio、Cloppy、X Clean Bot、HikikomoSwitch、キオクノタスケ、インストール英単語等）における共通プライバシーポリシーです。">
   
   <!-- Immediate Theme Initializer (Plan A: Slate Dark as default, avoids FOUC) -->
   <script>
@@ -113,7 +113,7 @@
         お勉強ロボ アプリケーション プライバシーポリシー
       </h1>
       <p class="text-xs text-slate-500 dark:text-slate-400 font-mono mb-8 pb-6 border-b border-slate-200 dark:border-slate-800">
-        最終改定日: 2026年10月26日
+        最終改定日: 2026年12月10日
       </p>
 
       <div class="space-y-8 text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -125,7 +125,7 @@
             1. はじめに（適用範囲）
           </h2>
           <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-            屋号「お勉強ロボ」（以下「当方」）は、当方が提供・配信するすべてのスマートフォン・タブレット向けアプリケーション（『キオクノタスケ』『インストール英単語』『ゲミニータン』および今後提供する関連アプリを含みます。以下「本アプリ」）における、利用者の情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。
+            屋号「お勉強ロボ」（以下「当方」）は、当方が提供・配信するすべてのスマートフォン・タブレットおよび Windows PC 向けアプリケーション（『V-Haishin_Studio』『Cloppy』『X Clean Bot』『HikikomoSwitch』『キオクノタスケ』『インストール英単語』『ゲミニータン』および今後提供する関連アプリを含みます。以下「本アプリ」）における、利用者の情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」）を定めます。
           </p>
         </section>
 
@@ -158,11 +158,13 @@
             3. アプリの権限および外部機能の利用
           </h2>
           <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
-            本アプリは、学習機能の提供に必要な最低限の機能のみを利用します。
+            本アプリは、学習支援・画像処理・配信管理等の機能提供に必要な最低限の権限のみを利用します。
           </p>
           <ul class="list-disc list-inside space-y-2 text-sm text-slate-600 dark:text-slate-300 pl-2">
-            <li><strong>音声再生（TTS / オーディオ機能）:</strong> 英単語・熟語の発音再生やアナウンス読み上げのためにのみ端末のオーディオ機能を利用します。マイクによる録音データを外部へ送信することはありません。</li>
-            <li><strong>端末内バックアップ機能:</strong> アプリ更新時や不意のトラブルから学習履歴を保護する目的で、端末内の安全な領域への二重自動バックアップを行います。外部クラウドへの無断同期は行いません。</li>
+            <li><strong>音声再生（TTS / オーディオ機能）:</strong> 読み上げ・発音再生および配信音声出力のためにのみ端末のオーディオ機能を利用します。</li>
+            <li><strong>端末内バックアップ機能:</strong> アプリ更新時や不意のトラブルから学習履歴・設定を保護する目的で、端末内の安全な領域へ自動バックアップを行います。外部クラウドへの無断同期は行いません。</li>
+            <li><strong>Google / YouTube / Twitch OAuth 連携（『V-Haishin_Studio』）:</strong> 利用者が任意で Google アカウント等の OAuth 認証を行った場合、取得したアクセストークン・リフレッシュトークンおよび各種 API キーは、配信枠の自動設定・ライブチャット取得・投稿といった明示的なアプリ機能の実行にのみ使用され、利用者端末内の暗号化領域（Windows DPAPI 等）にのみ保存されます。Google API を通じて取得したユーザーデータを当方のサーバーへ送信・収集・販売・広告利用することはありません（Google API Services User Data Policy / Limited Use 要件を遵守します）。</li>
+            <li><strong>Webカメラ・マイク・画面キャプチャ（『V-Haishin_Studio』）:</strong> 顔トラッキング、音声処理、および画面合成はすべて端末内でローカル実行され、利用者が配信開始した配信先や明示的に接続した P2P 通話相手、または利用者自身の API キーで呼び出す外部サービス以外に送信されることはありません。</li>
           </ul>
         </section>
 
@@ -228,8 +230,9 @@
         <img src="assets/images/brand_logo.jpg" alt="お勉強ロボ" class="w-6 h-6 rounded-full object-cover" />
         <p>© 2026 お勉強ロボ (Obenkyou Robo). All rights reserved.</p>
       </div>
-      <div class="flex items-center gap-6">
+      <div class="flex flex-wrap items-center justify-center gap-6">
         <a href="index.html" class="hover:text-slate-900 dark:hover:text-slate-200 transition">ホーム</a>
+        <a href="terms.html" class="hover:text-sky-700 dark:hover:text-sky-400 transition">利用規約</a>
         <a href="privacy.html" class="text-amber-700 dark:text-amber-400 font-semibold hover:text-amber-800 dark:hover:text-amber-300 transition">プライバシーポリシー</a>
         <a href="https://x.com/ObenkyoRobo" target="_blank" rel="noopener noreferrer" class="hover:text-sky-600 dark:hover:text-sky-400 transition flex items-center gap-1.5">
           <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
