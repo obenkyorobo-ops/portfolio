@@ -5,6 +5,86 @@
  */
 const projectsData = [
   {
+    id: "vhaishin",
+    title: "V-Haishin_Studio",
+    subtitle: "「立ち絵・VRM・ボイチェン・読上げ・配信までこれ1本」— 公式サンプル「レイダーパン子」同梱のオールインワンVTuber配信スタジオ",
+    category: "utility",
+    categoryLabel: "Windows / VTuberライブ配信スタジオ",
+    status: "Windows版 公開中 (無料DL)",
+    statusType: "release",
+    featured: true,
+    accentColor: "from-orange-600 via-amber-500 to-emerald-600",
+    badgeColor: "bg-orange-50 text-orange-900 border-orange-200 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800",
+    icon: "assets/images/vhaishin_icon.png",
+    previewImage: "assets/images/vhaishin_main.png",
+    installerUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Installer.zip",
+    rawExeUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Setup.exe",
+    portableUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Portable.zip",
+    summary: "ゲーム画面・背景・2D立ち絵／3D VRMアバターの3レイヤー合成に加え、Webカメラ顔トラッキング、声質補正DSP・リアルタイムボイチェン、VOICEVOXコメント読み上げ、AIトーク相方、P2Pコラボ通話まで1ウィンドウに統合したWindows専用VTuber配信アプリです。",
+    description: `
+      <div class="p-4 rounded-xl bg-gradient-to-r from-orange-50 via-white to-emerald-50 dark:from-orange-950/40 dark:via-slate-900 dark:to-emerald-950/40 border border-orange-300 dark:border-orange-700/60 mb-6 text-slate-800 dark:text-slate-200">
+        <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
+          <div class="flex items-center gap-2 text-orange-700 dark:text-orange-400 font-bold text-sm">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
+            <span>🎙️ Windows 10 / 11 対応（完全無料・サンプル「レイダーパン子」同梱）</span>
+          </div>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-900/60 text-orange-800 dark:text-orange-300 border border-orange-300 dark:border-orange-700 font-mono">v1.0.0 Official Release</span>
+        </div>
+        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+          OBSや外部仮想カメラ、読み上げソフトを何個も組み合わせて設定する手間をゼロに。ゲーム取り込みからアバター合成、声質調整・ボイチェン、VOICEVOXコメント読み上げ、YouTube / Twitch同時配信・録画までこれ1本で完結します。
+        </p>
+        <div class="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-700/50 text-[11px] text-slate-700 dark:text-slate-300 mb-3">
+          💡 <strong>SmartScreen（青い保護画面）を回避する方法：</strong><br>
+          下の<strong>「推奨インストーラーパック (.zip)」</strong>を解凍し、中の <code>1_インストール開始 (SmartScreen回避).bat</code> を実行すると保護画面なしでそのまま起動します（単体 <code>.exe</code> を直接開いた場合は<strong>［詳細情報］➜［実行］</strong>をクリックしてください）。
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Installer.zip" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-orange-600/20 transition transform hover:scale-105">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+            <span>推奨インストーラーパック (.zip)</span>
+          </a>
+          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Setup.exe" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-orange-700 dark:text-orange-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+            <span>単体インストーラー (.exe)</span>
+          </a>
+          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Portable.zip" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+            <span>ポータブル版 (.zip)</span>
+          </a>
+        </div>
+      </div>
+
+      <h4 class="text-slate-900 dark:text-slate-100 font-bold mb-2">✨ 主な機能 ＆ 配信ワークフロー</h4>
+      <ul class="list-disc list-inside space-y-1.5 text-slate-600 dark:text-slate-300 mb-4 text-xs sm:text-sm">
+        <li><strong>2D立ち絵 ＆ 3D VRM＋Webカメラ顔トラッキング:</strong> サンプルアバター「レイダーパン子」を初期収録。ガイド付きウィザードで自作の2D画像やVRoid Studio等の <code>.vrm</code> モデルも簡単に追加でき、顔トラッキングやまばたき・口パクに連動します。</li>
+        <li><strong>声質補正DSP・リアルタイムボイチェン・音声試聴テスト:</strong> 声の明瞭度補正や話している間だけゲーム音を下げる自動ダッキングに加え、録音→テスト再生・AI音声・コメント読み上げのワンクリック試聴を搭載。</li>
+        <li><strong>VOICEVOXコメント読み上げ ＆ Gemini AIラジオ相方:</strong> YouTube Live / Twitch のチャット取得・自動読み上げ・来訪者お迎え挨拶に対応。AIにゲーム画面を見せておしゃべりするモードも備えています。</li>
+        <li><strong>サーバー不要 P2P コラボ通話 ＆ 透過HUDオーバーレイ:</strong> 接続コードを共有するだけで配信者同士の声とアバターを並べて共演できるWebRTC P2Pコラボ、ゲーム中もコメントや同接を確認できるクリック透過HUDを内蔵。</li>
+      </ul>
+    `,
+    tags: ["Windows 10/11", "Python / PySide6", "2D / 3D VRM", "顔トラッキング", "VOICEVOX連携", "ボイチェンDSP", "YouTube / Twitch配信", "WebRTC P2Pコラボ"],
+    githubUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/tag/v-haishin-studio-v1.0.0",
+    demoUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.0.0/V-Haishin_Studio_Installer.zip",
+    demoLabel: "インストーラー DL",
+    metrics: [
+      { label: "対応OS", value: "Windows 10 / 11 (64bit)" },
+      { label: "アバター", value: "2D立ち絵（パン子同梱）＋ 3D VRM" },
+      { label: "音声機能", value: "声質補正DSP / ボイチェン / VOICEVOX" },
+      { label: "配信連携", value: "YouTube / Twitch 同時・P2Pコラボ" }
+    ],
+    screenshots: [
+      {
+        title: "V-Haishin_Studio メイン配信ダッシュボード",
+        tag: "メインUI（パン子）",
+        src: "assets/images/vhaishin_main.png",
+        caption: "3レイヤープレビュー合成（パン子サンプル）、音声バランスバー、コメント・システムログ2タブ、同接・配信制御をすっきり整理したダークテーマUI。"
+      },
+      {
+        title: "音声・声質補正・音量テスト設定画面",
+        tag: "環境設定（7タブ）",
+        src: "assets/images/vhaishin_settings.png",
+        caption: "自分の声の録音→テスト再生ボタンやAI音声テストボタンで、配信前にバランスを即確認できます。"
+      }
+    ]
+  },
+  {
     id: "cloppy",
     title: "Cloppy",
     subtitle: "「元フォルダーに別名保存」— ドラッグ＆ドロップで一瞬クロップ・リサイズ、複数枚の一括処理に対応したスマート画像加工ツール",
