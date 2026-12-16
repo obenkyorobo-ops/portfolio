@@ -20,9 +20,9 @@ const projectsData = [
     badgeColor: "bg-orange-50 text-orange-900 border-orange-200 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800",
     icon: "assets/images/vhaishin_icon.png",
     previewImage: "assets/images/vhaishin_main.png",
-    installerUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Installer.zip",
-    rawExeUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Setup.exe",
-    portableUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Portable.zip",
+    installerUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Installer.zip",
+    rawExeUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Setup.exe",
+    portableUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Portable.zip",
     summary: "ゲーム画面・背景・2D立ち絵／3D VRMアバターの3レイヤー合成に加え、Webカメラ顔＋腕・手ジェスチャートラッキング、声質補正DSP・リアルタイムボイチェン、VOICEVOXコメント読み上げ、AIトーク相方、P2Pコラボ通話まで1ウィンドウに統合したWindows専用VTuber配信アプリです。",
     description: `
       <div class="p-4 rounded-xl bg-gradient-to-r from-orange-50 via-white to-emerald-50 dark:from-orange-950/40 dark:via-slate-900 dark:to-emerald-950/40 border border-orange-300 dark:border-orange-700/60 mb-6 text-slate-800 dark:text-slate-200">
@@ -31,7 +31,7 @@ const projectsData = [
             <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
             <span>🎙️ Windows 10 / 11 対応（完全無料・2D立ち絵 / 3D VRM両対応）</span>
           </div>
-          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-900/60 text-orange-800 dark:text-orange-300 border border-orange-300 dark:border-orange-700 font-mono">v1.1.0 Official Release</span>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-900/60 text-orange-800 dark:text-orange-300 border border-orange-300 dark:border-orange-700 font-mono">v1.1.1 Official Release</span>
         </div>
         <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
           OBSや外部仮想カメラ、読み上げソフトを何個も組み合わせて設定する手間をゼロに。ゲーム取り込みからアバター合成、声質調整・ボイチェン、VOICEVOXコメント読み上げ、YouTube / Twitch同時配信・録画までこれ1本で完結します。
@@ -41,14 +41,14 @@ const projectsData = [
           下の<strong>「推奨インストーラーパック (.zip)」</strong>を解凍し、中の <code>1_インストール開始 (SmartScreen回避).bat</code> を実行すると保護画面なしでそのまま起動します（単体 <code>.exe</code> を直接開いた場合は<strong>［詳細情報］➜［実行］</strong>をクリックしてください）。
         </div>
         <div class="flex flex-wrap gap-2.5">
-          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Installer.zip" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-orange-600/20 transition transform hover:scale-105">
+          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Installer.zip" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-orange-600/20 transition transform hover:scale-105">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
             <span>推奨インストーラーパック (.zip)</span>
           </a>
-          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Setup.exe" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-orange-700 dark:text-orange-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Setup.exe" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-orange-700 dark:text-orange-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>単体インストーラー (.exe)</span>
           </a>
-          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Portable.zip" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Portable.zip" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>ポータブル版 (.zip)</span>
           </a>
         </div>
@@ -63,8 +63,8 @@ const projectsData = [
       </ul>
     `,
     tags: ["Windows 10/11", "Python / PySide6", "2D / 3D VRM", "顔・手ジェスチャー", "VOICEVOX連携", "ボイチェン＆DSP", "YouTube / Twitch配信", "WebRTC P2Pコラボ"],
-    githubUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/tag/v-haishin-studio-v1.1.0",
-    demoUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.0/V-Haishin_Studio_Installer.zip",
+    githubUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/tag/v-haishin-studio-v1.1.1",
+    demoUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.1/V-Haishin_Studio_Installer.zip",
     demoLabel: "インストーラー DL",
     metrics: [
       { label: "対応OS", value: "Windows 10 / 11 (64bit)" },
