@@ -349,7 +349,7 @@ const projectsData = [
     installerUrl: "assets/downloads/HikikomoSwitch_Installer.zip",
     rawExeUrl: "assets/downloads/HikikomoSwitch_Setup.exe",
     portableUrl: "assets/downloads/HikikomoSwitch_Portable.zip",
-    summary: "「回線を止めれば絶対に安全」を形にしたWindows常駐セキュリティツール。画面端の半透明ピルから、ワンクリックで全通信の完全ロックダウンやアプリ・ポート単位の遮断を実行できます。",
+    summary: "「回線を止めれば絶対に安全」を形にしたWindows常駐セキュリティツール。画面端の半透明ピル（マルチモニタ対応）からワンクリックで完全ロックダウン・ポート別遮断を実行。24時間外部アクセス検知・半透明トースト通知・アクセス元特定（国/地域/ISP/ホスト名）・CSVログ出力にも対応。",
     description: `
       <div class="p-4 rounded-xl bg-gradient-to-r from-emerald-50 via-white to-teal-50 dark:from-emerald-950/40 dark:via-slate-900 dark:to-teal-950/40 border border-emerald-300 dark:border-emerald-700/60 mb-6 text-slate-800 dark:text-slate-200">
         <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
@@ -357,10 +357,10 @@ const projectsData = [
             <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
             <span>🛡️ Windows 10 / 11 対応（追加ランタイム不要・完全無料）</span>
           </div>
-          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 font-mono">v1.0.0 Official Release</span>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 border border-emerald-300 dark:border-emerald-700 font-mono">v1.1.0 Official Release</span>
         </div>
         <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
-          「席を離れるときや夜間、PCをつけっぱなしにしておくのが不安」「怪しい通信をしている裏アプリや特定ポートだけを黙らせたい」——そんな悩みを一番シンプルかつ根本的に解決するコンセプトは、<strong>『回線を止めれば絶対に安全なのだ』</strong>という事実です。
+          「席を離れるときや夜間、PCをつけっぱなしにしておくのが不安」「怪しい通信をしている裏アプリや特定ポートだけを黙らせたい」「どこからアクセスが来たか知りたい」——そんな悩みを一番シンプルかつ根本的に解決するコンセプトは、<strong>『回線を止めれば絶対に安全なのだ』</strong>という事実です。
         </p>
         <div class="p-2.5 rounded-lg bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-700/50 text-[11px] text-slate-700 dark:text-slate-300 mb-3">
           💡 <strong>SmartScreen（青い保護画面）を回避する方法：</strong><br>
@@ -387,7 +387,9 @@ const projectsData = [
 
       <h4 class="text-slate-900 dark:text-slate-100 font-bold mb-2">✨ 主な機能 ＆ 鉄壁の防衛アーキテクチャ</h4>
       <ul class="list-disc list-inside space-y-1.5 text-slate-600 dark:text-slate-300 mb-4 text-xs sm:text-sm">
-        <li><strong>画面端から「にょっと」現れる半透明スリムピル:</strong> 普段は画面端の細いインジケーター（緑＝通常 / 赤＝引きこもり中）として控えめに待機。マウスを近づけた瞬間だけスライド出現し、9ドット（3×3）のグリップを掴んで上下左右の好きな辺・位置へ自由に配置できます。</li>
+        <li><strong>画面端から「にょっと」現れる半透明スリムピル（マルチモニタ対応）:</strong> 普段は画面端の細いインジケーター（緑＝通常 / 赤＝引きこもり中 / 橙ドット＝未読検知）として待機。マウスを近づけた瞬間だけスライド出現し、9ドット（3×3）グリップでのモニタ間ドラッグ移動、ドック／トレイ右クリック、一覧画面ボタンで上下左右の辺や表示モニタを自由に選択できます（Per-Monitor DPI対応）。</li>
+        <li><strong>24時間 外部アクセス検知 ＆ リアルタイムお知らせトースト:</strong> 着信TCP接続監視＋WindowsファイアウォールDROPログ監視のデュアルエンジンで外部アクセスを常時検知。作業やゲームのフォーカスを奪わない半透明トーストで通知し、トーストやログ画面からワンクリックで対象IPの通信を遮断できます（LANノイズ除外・重複まとめ対応）。</li>
+        <li><strong>アクセス元の詳細特定 ＆ 永続ログ（CSV出力対応）:</strong> 送信元を <code>外部WAN / LAN内 / ローカル</code> に自動分類し、GeoIPによる<strong>国・地域・ISP/組織</strong>・逆引きDNS<strong>ホスト名</strong>・対象ポート/アプリ名を自動記録。回線OFF中に検知したWANアクセスも回線復帰後に自動で再取得され、Excel対応UTF-8（BOM付）CSVとして書き出せます。</li>
         <li><strong>3重の完全ロックダウン（回線マスタースイッチ）:</strong>
           <ol class="list-decimal list-inside ml-4 mt-1 space-y-1 text-slate-500 dark:text-slate-400 text-xs">
             <li>Windows ファイアウォールの全プロファイルに <code>blockinboundalways,blockoutbound</code> を適用し、既存の「許可ルール」すら無視して全着信・全送信を完全拒否。</li>
@@ -400,14 +402,15 @@ const projectsData = [
         <li><strong>一度の管理者実行でずっと使える「常時管理者＆自動起動」:</strong> 初回または設定時に管理者権限を記憶させれば、次回起動時やPC再起動時もUAC確認なしで自動的に管理者権限のまま常駐します（フッターのスイッチでいつでもOFF可能）。</li>
       </ul>
     `,
-    tags: ["Windows 10/11", "完全ロックダウン", "ポート別通信遮断", "リアルタイム通信グラフ", "WPF半透明UI", "無料インストーラー配布"],
+    tags: ["Windows 10/11", "完全ロックダウン", "外部アクセス検知", "GeoIP・ISP特定", "マルチモニタ対応", "ポート別通信遮断", "リアルタイム通信グラフ", "WPF半透明UI"],
     githubUrl: "https://github.com/obenkyorobo-ops/portfolio",
-    demoUrl: "assets/downloads/HikikomoSwitch_Setup.exe",
+    demoUrl: "assets/downloads/HikikomoSwitch_Installer.zip",
     demoLabel: "インストーラー DL",
     metrics: [
       { label: "対応OS", value: "Windows 10 / 11 (64bit)" },
       { label: "防衛レベル", value: "全プロトコル遮断＋即時切断" },
-      { label: "常駐スタイル", value: "画面端スライド半透明ピル" }
+      { label: "検知・特定", value: "アクセス通知・GeoIP・CSVログ" },
+      { label: "常駐スタイル", value: "マルチモニタ半透明エッジピル" }
     ],
     screenshots: [
       {
