@@ -31,7 +31,7 @@ const projectsData = [
             <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-ping"></span>
             <span>🎙️ Windows 10 / 11 対応（完全無料・2D立ち絵 / 3D VRM両対応）</span>
           </div>
-          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-900/60 text-orange-800 dark:text-orange-300 border border-orange-300 dark:border-orange-700 font-mono">v1.1.2 Official Release</span>
+          <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-orange-100 dark:bg-orange-900/60 text-orange-800 dark:text-orange-300 border border-orange-300 dark:border-orange-700 font-mono">v1.1.3 Official Release</span>
         </div>
         <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
           OBSや外部仮想カメラ、読み上げソフトを何個も組み合わせて設定する手間をゼロに。ゲーム取り込みからアバター合成、声質調整・ボイチェン、VOICEVOXコメント読み上げ、YouTube / Twitch同時配信・録画までこれ1本で完結します。
