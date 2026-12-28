@@ -20,9 +20,9 @@ const projectsData = [
     badgeColor: "bg-orange-50 text-orange-900 border-orange-200 dark:bg-orange-950/60 dark:text-orange-300 dark:border-orange-800",
     icon: "assets/images/vhaishin_icon.png",
     previewImage: "assets/images/vhaishin_main.png",
-    installerUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Installer.zip",
-    rawExeUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Setup.exe",
-    portableUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Portable.zip",
+    installerUrl: "https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Installer.zip",
+    rawExeUrl: "https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Setup.exe",
+    portableUrl: "https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Portable.zip",
     summary: "ゲーム画面・背景・2D立ち絵／3D VRMアバターの3レイヤー合成に加え、Webカメラ顔＋腕・手ジェスチャートラッキング、声質補正DSP・リアルタイムボイチェン、VOICEVOXコメント読み上げ、AIトーク相方、P2Pコラボ通話まで1ウィンドウに統合したWindows専用VTuber配信アプリです。",
     description: `
       <div class="p-4 rounded-xl bg-gradient-to-r from-orange-50 via-white to-emerald-50 dark:from-orange-950/40 dark:via-slate-900 dark:to-emerald-950/40 border border-orange-300 dark:border-orange-700/60 mb-6 text-slate-800 dark:text-slate-200">
@@ -41,14 +41,14 @@ const projectsData = [
           下の<strong>「推奨インストーラーパック (.zip)」</strong>を解凍し、中の <code>1_インストール開始 (SmartScreen回避).bat</code> を実行すると保護画面なしでそのまま起動します（単体 <code>.exe</code> を直接開いた場合は<strong>［詳細情報］➜［実行］</strong>をクリックしてください）。
         </div>
         <div class="flex flex-wrap gap-2.5">
-          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Installer.zip" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-orange-600/20 transition transform hover:scale-105">
+          <a href="https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Installer.zip" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-orange-600 to-amber-600 hover:from-orange-700 hover:to-amber-700 text-white font-extrabold text-xs flex items-center gap-2 shadow-md shadow-orange-600/20 transition transform hover:scale-105">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
             <span>推奨インストーラーパック (.zip)</span>
           </a>
-          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Setup.exe" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-orange-700 dark:text-orange-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <a href="https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Setup.exe" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-orange-700 dark:text-orange-400 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>単体インストーラー (.exe)</span>
           </a>
-          <a href="https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Portable.zip" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
+          <a href="https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Portable.zip" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-semibold text-xs border border-slate-300 dark:border-slate-700 flex items-center gap-1.5 transition shadow-sm">
             <span>ポータブル版 (.zip)</span>
           </a>
         </div>
@@ -58,13 +58,14 @@ const projectsData = [
       <ul class="list-disc list-inside space-y-1.5 text-slate-600 dark:text-slate-300 mb-4 text-xs sm:text-sm">
         <li><strong>自作2D立ち絵 ＆ 3D VRM かんたん登録＋顔・腕・手ジェスチャー認識:</strong> ガイド付きウィザードで2D立ち絵（半開き口・ウインク差分を自動合成）や <code>.vrm</code> モデルをドラッグ＆ドロップで登録。Webカメラによる顔トラ・まばたき・口パクに加え、腕の動きやピース・グッド・指差し等の手ジェスチャーに連動します。</li>
         <li><strong>アプリ別ゲーム音声キャプチャ・声質補正DSP・リアルタイムボイチェン・音量試聴テスト:</strong> 配信画面で選んだゲーム音声・自分のマイク・コラボ相手の音声だけをミックス（ブラウザ等の他アプリ音カット）。集合住宅向けの小声ブースト／深夜ささやき補正、3種類のレトロ無線/AMラジオフィルター、自動ダッキングに加え、録音→テスト再生・AI音声・コメント読み上げのワンクリック試聴を搭載。</li>
-        <li><strong>VOICEVOXコメント読み上げ ＆ Gemini AIラジオ相方:</strong> YouTube Live / Twitch（TLS対応）のチャット取得・自動読み上げ・来訪者お迎え挨拶に対応。AIにゲーム画面を見せておしゃべりするモードも備えています。</li>
+        <li><strong>VOICEVOXコメント読み上げ ＆ Gemini AIラジオ相方:</strong> YouTube Live / Twitch（TLS対応）のチャット取得・自動読み上げ（顔文字・絵文字のみコメントの「顔文字」読み上げ対応）・来訪者お迎え挨拶に対応。AIにゲーム画面を見せておしゃべりするモードも備えています。</li>
+        <li><strong>離席モード（BRB看板）＆ 自動アップデート:</strong> ワンクリック（<code>Ctrl+Shift+B</code>）でアバターが画面外へ退場し、カスタム透過画像またはテキスト立て看板を表示（離席時の自動マイクミュート・復帰時解除対応）。GitHub Releases 経由の SHA-256 検証付き自動アップデートにも対応しました。</li>
         <li><strong>柔軟な画面レイアウト・P2Pコラボ通話・透過HUDオーバーレイ:</strong> 半画面時は邪魔にならないオーバーレイメニュー、最大化・全画面時は自動で横並び表示に切替。接続コード共有だけのWebRTC P2Pコラボやクリック透過HUDも内蔵しています。</li>
       </ul>
     `,
     tags: ["Windows 10/11", "Python / PySide6", "2D / 3D VRM", "顔・手ジェスチャー", "VOICEVOX連携", "ボイチェン＆DSP", "YouTube / Twitch配信", "WebRTC P2Pコラボ"],
-    githubUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/tag/v-haishin-studio-v1.1.2",
-    demoUrl: "https://github.com/obenkyorobo-ops/portfolio/releases/download/v-haishin-studio-v1.1.2/V-Haishin_Studio_Installer.zip",
+    githubUrl: "https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest",
+    demoUrl: "https://github.com/obenkyorobo-ops/V-Haishin_Studio/releases/latest/download/V-Haishin_Studio_Installer.zip",
     demoLabel: "インストーラー DL",
     metrics: [
       { label: "対応OS", value: "Windows 10 / 11 (64bit)" },
